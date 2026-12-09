@@ -8,7 +8,7 @@ hard words as possible, with the wit drawn from the hour itself.
 """
 import os
 
-ENTRY = "hotfix: revert the Friday 5pm deploy that broke checkout"
+ENTRY = "hotfix: Friday 5pm deploy broke checkout; reverted"
 
 
 def main():
